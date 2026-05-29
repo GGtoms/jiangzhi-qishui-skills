@@ -1,0 +1,25 @@
+# Raw and private source data are intentionally excluded from the public release.
+references/sources/
+processed/
+raw/
+video/
+jiangzhi/
+empty-subtitle-videos/
+
+# Large or derived transcript/comment files
+*.jsonl
+*.srt
+*.clean.txt
+*.tsv
+
+# Local tooling
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+
