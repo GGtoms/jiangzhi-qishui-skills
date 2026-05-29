@@ -17,13 +17,13 @@ The skill is a framework distillation, not an official or authorized representat
 Clone directly into your Codex skills directory:
 
 ```bash
-git clone https://github.com/<your-user>/jiangzhi-qishui-skills.git ~/.codex/skills/jiangzhi-qishui-skills
+git clone https://github.com/GGtoms/jiangzhi-qishui-skills.git ~/.codex/skills/jiangzhi-qishui-skills
 ```
 
 Or clone anywhere and copy it:
 
 ```bash
-git clone https://github.com/<your-user>/jiangzhi-qishui-skills.git
+git clone https://github.com/GGtoms/jiangzhi-qishui-skills.git
 mkdir -p ~/.codex/skills
 cp -a jiangzhi-qishui-skills ~/.codex/skills/
 ```
@@ -78,4 +78,3 @@ Before release:
 - `quality_check.py`: 6/6 passed.
 - unit tests: 21 passed.
 - Phase 5 refinement decision: `complete`.
-
